@@ -3,6 +3,11 @@
 This repository demonstrates how to **migrate Qdrant collections from one server to another** safely, including handling empty collections.
 
 
+## 🎬 Video Demonstration
+
+[![Watch on Youtube](https://i.ytimg.com/vi/sKp9cwJ5yDI/maxresdefault.jpg)](https://youtu.be/sKp9cwJ5yDI)
+
+
 ## 🔹 Prerequisites
 
 - Qdrant container with **gRPC enabled** (`QDRANT__SERVICE__ENABLE_GRPC: true`)  
