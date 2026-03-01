@@ -19,8 +19,18 @@ cat compose.yaml
 http://192.168.1.210:6333/dashboard
 ```
 
+## 🔹 Clone Repo
+```bash
+git clone https://github.com/meibraransari/qdrant-data-migration.git
+cd qdrant-data-migration
+```
 
 ## 🔹 Migration Script
+
+* Uses variables for `source_url` and `target_url`
+* Loops through all collections
+* Migrates collections using `qdrant-migration` docker image
+* Logs success ✅ / failure ❌ per collection
 
 `migration.sh` automates migration from **source** → **target**:
 
@@ -30,12 +40,6 @@ or
 date=$(date +%Y-%m-%d_%H-%M-%S)
 bash migration.sh 2>&1 | tee "log_migration_$date" 
 ```
-
-* Uses variables for `source_url` and `target_url`
-* Loops through all collections
-* Migrates collections using `qdrant-migration` docker image
-* Logs success ✅ / failure ❌ per collection
-
 
 ## 🔹 Compare Source and Target
 
@@ -74,7 +78,7 @@ Migrating collection 'dummy_collections1'...
 ## 🔗 Useful Links
 
 * [Qdrant Documentation](https://qdrant.tech/documentation/)
-* [Qdrant Migration Docker](https://hub.docker.com/r/registry.cloud.qdrant.io/library/qdrant-migration)
+* [Qdrant Migration Docker](https://qdrant.tech/documentation/tutorials-operations/migration/)
 
 
 ## 📝 License
