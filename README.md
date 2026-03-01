@@ -55,10 +55,10 @@ bash compare_migration.sh
 ```bash
 Collection         | Source Count | Target Count | Match
 --------------------------------------------------------
-dummy_raeesha1     |              |              | ✅
-dummy_raeesha2     |              |              | ✅
-dummy_raeesha3     |              |              | ✅
-dummy_raeesha4     |              |              | ✅
+dummy_collection1     |              |              | ✅
+dummy_collection2     |              |              | ✅
+dummy_collection3     |              |              | ✅
+dummy_collection4     |              |              | ✅
 ```
 
 

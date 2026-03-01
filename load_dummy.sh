@@ -4,7 +4,7 @@
 # Configuration variables
 # =========================
 max_collection=4
-collection_name="dummy_raeesha"
+collection_name="dummy_collection"
 api_url="http://192.168.1.210:6333"
 points_per_collection=5
 vector_dim=4
