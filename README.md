@@ -52,9 +52,14 @@ bash compare_migration.sh
 * Compares `points_count` of each collection
 * Prints table:
 
-| Collection         | Source Count | Target Count | Match |
-|  |  |  | -- |
-| dummy_collections1 |              |              | ✅    |
+```bash
+Collection         | Source Count | Target Count | Match
+--------------------------------------------------------
+dummy_raeesha1     |              |              | ✅
+dummy_raeesha2     |              |              | ✅
+dummy_raeesha3     |              |              | ✅
+dummy_raeesha4     |              |              | ✅
+```
 
 
 ## ⚡ Notes / Tips
